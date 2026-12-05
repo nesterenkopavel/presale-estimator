@@ -1,14 +1,19 @@
 # presale-estimator
 
-A deterministic estimation engine for branding and creative projects. It turns a
-scope spec, a service catalog, and a rate card into a reproducible estimate:
-role hours, phase totals, cost, price, margin, validation gates, and a
-review-ready Markdown proposal.
+A deterministic estimation engine for fast presale and tender responses in
+branding and creative services. It turns a scope spec, a service catalog, and a
+rate card into a reproducible estimate: role hours, phase totals, cost, price,
+margin, validation gates, and a review-ready Markdown proposal.
 
-This is deliberately **not** an AI tool. The numbers come from explicit inputs,
-so two people can rebuild the same estimate and see exactly where a difference
-comes from. Use AI to decompose an ambiguous brief; use this engine to price the
-resulting scope.
+This is the tool for the first commercial conversation, when a client sends a
+fixed list of deliverables and needs a number before anyone has written a
+detailed brief. It is deliberately **not** an AI tool: the numbers come from
+explicit inputs, so two people can rebuild the same estimate and see exactly
+where a difference comes from.
+
+For an ambiguous brief that still needs to be decomposed into phases, roles, and
+tracked hours, use
+[scope-pilot](https://github.com/nesterenkopavel/scope-pilot).
 
 ## What it solves
 

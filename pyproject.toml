@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "presale-estimator"
+version = "0.1.0"
+description = "Deterministic rate-card and scope estimation for creative projects, with validation gates and proposal export."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Pavel Nesterenko" }]
+keywords = ["estimation", "presale", "agency", "rate-card", "proposal"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+presale-estimator = "presale_estimator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["presale_estimator*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,97 @@
+{
+  "project": "Product launch campaign for Sample Health",
+  "client": "Sample Health",
+  "currency": "USD",
+  "lines": [
+    {
+      "item_id": "campaign_concept",
+      "name": "Campaign concept and art direction",
+      "phase": "visual_identity",
+      "phase_label": "Visual Identity",
+      "quantity": 1,
+      "hours": {
+        "art_director": 30.0,
+        "designer": 20.0,
+        "project_manager": 6.0
+      },
+      "cost": 2868.0,
+      "price": 6860.0
+    },
+    {
+      "item_id": "launch_assets",
+      "name": "Launch asset production",
+      "phase": "digital",
+      "phase_label": "Digital",
+      "quantity": 1,
+      "hours": {
+        "art_director": 12.0,
+        "designer": 36.0,
+        "project_manager": 5.0
+      },
+      "cost": 2422.0,
+      "price": 5765.0
+    },
+    {
+      "item_id": "social_kit",
+      "name": "Social launch kit",
+      "phase": "digital",
+      "phase_label": "Digital",
+      "quantity": 1,
+      "hours": {
+        "art_director": 8.0,
+        "designer": 24.0,
+        "project_manager": 3.0
+      },
+      "cost": 1602.0,
+      "price": 3815.0
+    }
+  ],
+  "phase_totals": [
+    {
+      "phase": "visual_identity",
+      "phase_label": "Visual Identity",
+      "hours": 56.0,
+      "cost": 2868.0,
+      "price": 6860.0
+    },
+    {
+      "phase": "digital",
+      "phase_label": "Digital",
+      "hours": 88.0,
+      "cost": 4024.0,
+      "price": 9580.0
+    }
+  ],
+  "hours_by_role": {
+    "strategist": 0.0,
+    "art_director": 50.0,
+    "designer": 80.0,
+    "project_manager": 14.0
+  },
+  "economics": {
+    "base_cost": 6892.0,
+    "base_price": 16440.0,
+    "contingency_pct": 12.0,
+    "contingency_cost": 827.04,
+    "contingency_price": 1972.8,
+    "discount_pct": 5.0,
+    "discount_amount": 920.64,
+    "total_cost": 7719.04,
+    "total_price": 17492.16,
+    "margin_pct": 55.87,
+    "margin_amount": 9773.12
+  },
+  "total_hours": 144.0,
+  "timeline_weeks": 6,
+  "capacity_hours_per_week": 35.0,
+  "target_margin_pct": 42.0,
+  "notes": "Media spend and influencer fees are out of scope.",
+  "assumptions": [
+    "Planned hours come from the catalog and the supplied rate card.",
+    "Third-party licensing, media spend, and travel are excluded unless listed.",
+    "One consolidated revision round per deliverable is included.",
+    "Contingency is a financial reserve and is not converted into planned hours.",
+    "The timeline assumes 35 productive hours per week across the team."
+  ],
+  "risks": []
+}

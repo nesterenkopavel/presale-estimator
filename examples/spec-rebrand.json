@@ -1,0 +1,18 @@
+{
+  "project": "Brand system for Example Retail",
+  "client": "Example Retail",
+  "items": [
+    "stakeholder_interviews",
+    "brand_audit",
+    "positioning",
+    "identity_system",
+    "brand_guidelines",
+    "website_ui"
+  ],
+  "contingency_pct": 10,
+  "discount_pct": 0,
+  "target_margin_pct": 45,
+  "timeline_weeks": 12,
+  "capacity_hours_per_week": 30,
+  "notes": "Kick-off is assumed in week 1. Client supplies product photography."
+}

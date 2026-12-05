@@ -1,0 +1,154 @@
+{
+  "project": "Brand system for Example Retail",
+  "client": "Example Retail",
+  "currency": "USD",
+  "lines": [
+    {
+      "item_id": "stakeholder_interviews",
+      "name": "Stakeholder interviews",
+      "phase": "research_strategy",
+      "phase_label": "Research & Strategy",
+      "quantity": 1,
+      "hours": {
+        "strategist": 18.0,
+        "project_manager": 6.0
+      },
+      "cost": 1218.0,
+      "price": 2850.0
+    },
+    {
+      "item_id": "brand_audit",
+      "name": "Brand and competitor audit",
+      "phase": "research_strategy",
+      "phase_label": "Research & Strategy",
+      "quantity": 1,
+      "hours": {
+        "strategist": 10.0,
+        "designer": 6.0,
+        "project_manager": 4.0
+      },
+      "cost": 954.0,
+      "price": 2240.0
+    },
+    {
+      "item_id": "positioning",
+      "name": "Positioning and messaging platform",
+      "phase": "research_strategy",
+      "phase_label": "Research & Strategy",
+      "quantity": 1,
+      "hours": {
+        "strategist": 24.0,
+        "art_director": 6.0,
+        "project_manager": 6.0
+      },
+      "cost": 1908.0,
+      "price": 4500.0
+    },
+    {
+      "item_id": "identity_system",
+      "name": "Visual identity system",
+      "phase": "visual_identity",
+      "phase_label": "Visual Identity",
+      "quantity": 1,
+      "hours": {
+        "strategist": 8.0,
+        "art_director": 28.0,
+        "designer": 60.0,
+        "project_manager": 10.0
+      },
+      "cost": 5020.0,
+      "price": 11950.0
+    },
+    {
+      "item_id": "brand_guidelines",
+      "name": "Brand guidelines",
+      "phase": "guidelines",
+      "phase_label": "Guidelines",
+      "quantity": 1,
+      "hours": {
+        "strategist": 8.0,
+        "art_director": 10.0,
+        "designer": 32.0,
+        "project_manager": 8.0
+      },
+      "cost": 2688.0,
+      "price": 6370.0
+    },
+    {
+      "item_id": "website_ui",
+      "name": "Website UI design",
+      "phase": "digital",
+      "phase_label": "Digital",
+      "quantity": 1,
+      "hours": {
+        "art_director": 18.0,
+        "designer": 48.0,
+        "project_manager": 10.0
+      },
+      "cost": 3476.0,
+      "price": 8260.0
+    }
+  ],
+  "phase_totals": [
+    {
+      "phase": "research_strategy",
+      "phase_label": "Research & Strategy",
+      "hours": 80.0,
+      "cost": 4080.0,
+      "price": 9590.0
+    },
+    {
+      "phase": "visual_identity",
+      "phase_label": "Visual Identity",
+      "hours": 106.0,
+      "cost": 5020.0,
+      "price": 11950.0
+    },
+    {
+      "phase": "guidelines",
+      "phase_label": "Guidelines",
+      "hours": 58.0,
+      "cost": 2688.0,
+      "price": 6370.0
+    },
+    {
+      "phase": "digital",
+      "phase_label": "Digital",
+      "hours": 76.0,
+      "cost": 3476.0,
+      "price": 8260.0
+    }
+  ],
+  "hours_by_role": {
+    "strategist": 68.0,
+    "art_director": 62.0,
+    "designer": 146.0,
+    "project_manager": 44.0
+  },
+  "economics": {
+    "base_cost": 15264.0,
+    "base_price": 36170.0,
+    "contingency_pct": 10.0,
+    "contingency_cost": 1526.4,
+    "contingency_price": 3617.0,
+    "discount_pct": 0.0,
+    "discount_amount": 0.0,
+    "total_cost": 16790.4,
+    "total_price": 39787.0,
+    "margin_pct": 57.8,
+    "margin_amount": 22996.6
+  },
+  "total_hours": 320.0,
+  "timeline_weeks": 12,
+  "capacity_hours_per_week": 30.0,
+  "target_margin_pct": 45.0,
+  "notes": "Kick-off is assumed in week 1. Client supplies product photography.",
+  "assumptions": [
+    "Planned hours come from the catalog and the supplied rate card.",
+    "Third-party licensing, media spend, and travel are excluded unless listed.",
+    "One consolidated revision round per deliverable is included.",
+    "Contingency is a financial reserve and is not converted into planned hours.",
+    "The timeline assumes 30 productive hours per week across the team."
+  ],
+  "risks": []
+}

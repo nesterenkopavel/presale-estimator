@@ -1,0 +1,81 @@
+{
+  "items": [
+    {
+      "id": "stakeholder_interviews",
+      "name": "Stakeholder interviews",
+      "phase": "research_strategy",
+      "description": "Six interviews, synthesis, and a decision memo.",
+      "hours": { "strategist": 18, "project_manager": 6 }
+    },
+    {
+      "id": "brand_audit",
+      "name": "Brand and competitor audit",
+      "phase": "research_strategy",
+      "description": "Audit of current assets, touchpoints, and three competitors.",
+      "hours": { "strategist": 10, "designer": 6, "project_manager": 4 }
+    },
+    {
+      "id": "positioning",
+      "name": "Positioning and messaging platform",
+      "phase": "research_strategy",
+      "description": "Positioning statement, value pillars, and message hierarchy.",
+      "hours": { "strategist": 24, "art_director": 6, "project_manager": 6 }
+    },
+    {
+      "id": "naming",
+      "name": "Naming exploration",
+      "phase": "research_strategy",
+      "description": "Three territories, a shortlist, and a linguistic review.",
+      "hours": { "strategist": 12, "art_director": 10, "project_manager": 4 }
+    },
+    {
+      "id": "identity_system",
+      "name": "Visual identity system",
+      "phase": "visual_identity",
+      "description": "Logo system, color, typography, layout, and core applications.",
+      "hours": { "strategist": 8, "art_director": 28, "designer": 60, "project_manager": 10 }
+    },
+    {
+      "id": "campaign_concept",
+      "name": "Campaign concept and art direction",
+      "phase": "visual_identity",
+      "description": "One campaign platform with two visual routes and production notes.",
+      "hours": { "art_director": 30, "designer": 20, "project_manager": 6 }
+    },
+    {
+      "id": "brand_guidelines",
+      "name": "Brand guidelines",
+      "phase": "guidelines",
+      "description": "Usage rules, templates, and a compact digital guideline.",
+      "hours": { "strategist": 8, "art_director": 10, "designer": 32, "project_manager": 8 }
+    },
+    {
+      "id": "website_ui",
+      "name": "Website UI design",
+      "phase": "digital",
+      "description": "Six responsive page templates and a component inventory.",
+      "hours": { "art_director": 18, "designer": 48, "project_manager": 10 }
+    },
+    {
+      "id": "social_kit",
+      "name": "Social launch kit",
+      "phase": "digital",
+      "description": "Twelve post templates and three short-form video frames.",
+      "hours": { "art_director": 8, "designer": 24, "project_manager": 3 }
+    },
+    {
+      "id": "design_system",
+      "name": "Design system handover",
+      "phase": "digital",
+      "description": "Tokens, component rules, and a developer handover session.",
+      "hours": { "art_director": 16, "designer": 40, "project_manager": 6 }
+    },
+    {
+      "id": "launch_assets",
+      "name": "Launch asset production",
+      "phase": "digital",
+      "description": "Adapt one campaign route across five launch touchpoints.",
+      "hours": { "art_director": 12, "designer": 36, "project_manager": 5 }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "currency": "USD",
+  "rates": {
+    "strategist": { "cost": 55, "price": 130 },
+    "art_director": { "cost": 60, "price": 145 },
+    "designer": { "cost": 42, "price": 100 },
+    "project_manager": { "cost": 38, "price": 85 }
+  }
+}
